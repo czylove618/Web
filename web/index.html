@@ -47,6 +47,11 @@
            rel="noopener noreferrer"
            class="tool-link"
            title="跳转金山文档">📊 皮肤表(全) ↗</a>
+        <a href="https://github.com/czylove618/Web/tree/master"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="tool-link"
+           title="跳转github仓库"> git仓库 ↗</a>
     </div>
 
     <details id="optimizerPanel" class="optimizer">
@@ -72,13 +77,12 @@
             </div>
 
             <details class="opt-cand-section" open>
-                <summary><strong>候选皮肤池</strong>（皮肤2、皮肤3 从中选择；皮肤1 固定保留原值；允许同一互斥组皮肤多次入选）</summary>
+                <summary><strong>候选皮肤池</strong>（皮肤2、皮肤3 从中选择；皮肤1 固定保留原值；允许同一互斥组皮肤多次入选；修改默认勾选见说明[四]）</summary>
                 <div class="opt-row opt-cand-toolbar">
                     <input type="text" id="optCandSearch" placeholder="搜索皮肤名..." class="opt-cand-search">
                     <button type="button" id="optCandSelectAll"   class="opt-mini-btn">全选当前</button>
                     <button type="button" id="optCandClearAll"    class="opt-mini-btn">清空当前</button>
                     <button type="button" id="optCandRoleOnly"    class="opt-mini-btn">默认勾选</button>
-<!--                    <button type="button" id="optCandSelectEmpty" class="opt-mini-btn">勾选空点化</button>-->
                     <span id="optCandCount" class="opt-hint">已选 0 / 0</span>
                 </div>
                 <div id="optCandList" class="opt-cand-list"></div>
